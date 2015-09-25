@@ -1,1 +1,0 @@
-Users are encouraged to check the description of each script and use the scripts at their own risk.
