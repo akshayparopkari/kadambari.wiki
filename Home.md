@@ -8,11 +8,13 @@ Python scripts
 - combine_data.py
 - common_seqs_count.py
 - fill_empty_gramox_data.py
+- filter_biom.py
 - gramox_calc.py
 - gramox_to_itol_color.py
 - grep_count_seqs.py
-- network_plot.py
-- plot_gramox.py
+- network_plot_python.py
+- network_plots_gephi.py
+- pct_abd_gramox.py
 - remove_duplicate_genes.py
 - run_merge_cmd.py
 - run_qual_filter_cmd.py
